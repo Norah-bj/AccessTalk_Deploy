@@ -1,0 +1,135 @@
+import React from "react";
+import { Button } from "../../../../components/ui/button";
+import { Separator } from "../../../../components/ui/separator";
+
+const companyLinks = [
+  { label: "About Us", href: "#" },
+  { label: "Features", href: "#" },
+  { label: "Testimonies", href: "#" },
+  { label: "Contact Us", href: "#" },
+];
+
+const legalLinks = [
+  { label: "Privacy Policy", href: "#" },
+  { label: "Terms and Conditions", href: "#" },
+  { label: "Cookies", href: "#" },
+];
+
+const supportLinks = [
+  { label: "Help Center", href: "#" },
+  { label: "Contact", href: "#" },
+  { label: "Developer's API", href: "#" },
+  { label: "Sitemap", href: "#" },
+];
+
+const footerBottomLinks = [
+  { label: "© Wispr Flow 2025", href: "#" },
+  { label: "Terms", href: "#" },
+  { label: "Privacy", href: "#" },
+  { label: "Data Controls", href: "#" },
+];
+
+export const FooterSection = (): JSX.Element => {
+  return (
+    <footer className="flex flex-col w-full items-center">
+      <div className="w-full rounded-[40px]">
+        <div className="w-full max-w-[1138px] mx-auto pt-20 pb-0">
+          <div className="grid grid-cols-1 md:grid-cols-[416px_auto_auto_auto] gap-8 mb-16">
+            <div className="flex flex-col gap-6">
+              <div className="flex items-center gap-4 h-[50px]">
+                <img
+                  className="w-[50px] h-[50px]"
+                  alt="AccessTalk Logo"
+                  src="/group-342-1.png"
+                />
+                <div className="[font-family:'Roboto',Helvetica] font-medium text-3xl leading-[30px] whitespace-nowrap">
+                  <span className="text-white">Access</span>
+                  <span className="text-[#1ab4cc]">Talk</span>
+                </div>
+              </div>
+
+              <p className="[font-family:'Figtree',Helvetica] font-bold text-[#f9f6ff] text-[28px] tracking-[-0.56px] leading-7">
+                Think it, speak it, it is done.
+              </p>
+
+              <Button className="w-fit bg-[#1ab4cc] hover:bg-[#1ab4cc]/90 rounded-[800px] shadow-[0px_27px_96px_transparent,0px_24px_61px_#886dc208,0px_15px_15px_#886dc22b,0px_8px_4px_#886dc205] px-6 py-4 h-[46px]">
+                <span className="[font-family:'Figtree',Helvetica] font-semibold text-[#191521] text-sm">
+                  Download for free
+                </span>
+              </Button>
+            </div>
+
+            <nav className="flex flex-col gap-4">
+              <h3 className="[font-family:'Figtree',Helvetica] font-bold text-[#f9f6ff] text-2xl tracking-[-0.48px] leading-[31.9px] mb-[15.9px]">
+                Company
+              </h3>
+              {companyLinks.map((link, index) => (
+                <a
+                  key={index}
+                  href={link.href}
+                  className="[font-family:'Figtree',Helvetica] font-medium text-[#f9f6ff] text-lg leading-[27px] hover:text-[#1ab4cc] transition-colors"
+                >
+                  {link.label}
+                </a>
+              ))}
+            </nav>
+
+            <nav className="flex flex-col gap-4">
+              <h3 className="[font-family:'Figtree',Helvetica] font-bold text-[#f9f6ff] text-2xl tracking-[-0.48px] leading-[31.9px] mb-[15.9px]">
+                Legal
+              </h3>
+              {legalLinks.map((link, index) => (
+                <a
+                  key={index}
+                  href={link.href}
+                  className="[font-family:'Figtree',Helvetica] font-medium text-[#f9f6ff] text-lg leading-[27px] hover:text-[#1ab4cc] transition-colors"
+                >
+                  {link.label}
+                </a>
+              ))}
+            </nav>
+
+            <nav className="flex flex-col gap-4">
+              <h3 className="[font-family:'Figtree',Helvetica] font-bold text-[#f9f6ff] text-2xl tracking-[-0.48px] leading-[31.9px] mb-[15.9px]">
+                Support
+              </h3>
+              {supportLinks.map((link, index) => (
+                <a
+                  key={index}
+                  href={link.href}
+                  className="[font-family:'Figtree',Helvetica] font-medium text-[#f9f6ff] text-lg leading-[27px] hover:text-[#1ab4cc] transition-colors"
+                >
+                  {link.label}
+                </a>
+              ))}
+            </nav>
+          </div>
+        </div>
+      </div>
+
+      <div className="w-full max-w-[1138px] mx-auto">
+        <Separator className="bg-[#f5f5f566] mb-6" />
+
+        <div className="flex flex-col md:flex-row items-center justify-between gap-6 pb-4">
+          <div className="flex flex-wrap items-center gap-6">
+            {footerBottomLinks.map((link, index) => (
+              <a
+                key={index}
+                href={link.href}
+                className="[font-family:'Figtree',Helvetica] font-semibold text-[#1ab4cc] text-base tracking-[-0.32px] leading-6 hover:underline"
+              >
+                {link.label}
+              </a>
+            ))}
+          </div>
+
+          <img
+            className="w-36 h-6"
+            alt="Social media links"
+            src="/div--w-layout-grid-.svg"
+          />
+        </div>
+      </div>
+    </footer>
+  );
+};

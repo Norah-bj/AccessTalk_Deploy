@@ -1,0 +1,81 @@
+import { MessageCircleIcon } from "lucide-react";
+import React from "react";
+import { Badge } from "../../../../components/ui/badge";
+import { Card, CardContent } from "../../../../components/ui/card";
+
+const testimonials = [
+  {
+    avatar: "/download--3-.png",
+    text: "AccessTalk changed the way I use my phone. I can now read my messages, call my friends, and even ask for directions — all by voice. It makes me feel independent.",
+  },
+  {
+    avatar: "/black-and-white-portrait.png",
+    text: "My son uses AccessTalk every day. Before, he needed help to make a call. Now, he just speaks, and the app does the rest. It's made life easier for both of us.",
+  },
+  {
+    avatar: "/download--2-.png",
+    text: "AccessTalk is more than an app — it's inclusion in action. Finally, we have a voice assistant that understands Kinyarwanda and works offline. That's a game changer.",
+  },
+];
+
+export const FeaturesSection = (): JSX.Element => {
+  return (
+    <section className="w-full bg-white">
+      <div className="relative w-full bg-[#0b82a71a] py-[72px]">
+        <img
+          className="absolute w-[28.64%] top-[calc(50%-186px)] left-0 h-[425px]"
+          alt="Line"
+          src="/line-2.png"
+        />
+
+        <img
+          className="absolute w-[24.62%] top-1/2 left-[86.22%] h-[370px] -translate-y-1/2"
+          alt="Line"
+          src="/line-3.png"
+        />
+
+        <div className="flex flex-col items-center justify-center gap-[50px] max-w-[1196px] mx-auto px-4">
+          <Badge
+            variant="outline"
+            className="h-[58px] px-[51px] bg-[#ffffff1a] rounded-[50px] border-[#1ab4cc] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)]"
+          >
+            <MessageCircleIcon className="w-6 h-6 mr-2.5 text-[#1ab4cc]" />
+            <span className="[font-family:'Roboto',Helvetica] font-medium text-[#1ab4cc] text-2xl tracking-[0] leading-6">
+              Testimonies
+            </span>
+          </Badge>
+
+          <h2 className="max-w-[942px] [font-family:'Roboto',Helvetica] font-medium text-[40px] text-center tracking-[0] leading-10">
+            <span className="text-black">Words From Our </span>
+            <span className="text-[#1ab4cc]">Satisfied Clients</span>
+          </h2>
+
+          <div className="flex items-start gap-[21px] w-full justify-center flex-wrap lg:flex-nowrap">
+            {testimonials.map((testimonial, index) => (
+              <div
+                key={index}
+                className="relative w-full max-w-[384.67px] h-[278px]"
+              >
+                <Card className="absolute top-[50px] left-0 w-full h-[228px] rounded-[20px] border-[none] before:content-[''] before:absolute before:inset-0 before:p-0.5 before:rounded-[20px] before:[background:linear-gradient(180deg,rgba(6,87,153,0)_0%,rgba(10,145,255,1)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none">
+                  <CardContent className="pt-[80px] px-[82px] pb-6">
+                    <p className="[font-family:'Roboto',Helvetica] font-normal text-black text-base text-center tracking-[0] leading-[normal]">
+                      {testimonial.text}
+                    </p>
+                  </CardContent>
+                </Card>
+
+                <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[100px] h-[100px] flex items-center justify-center rounded-[100px] border-[none] bg-[linear-gradient(180deg,rgba(99,127,153,0)_0%,rgba(164,211,255,1)_68%)] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-[100px] before:[background:linear-gradient(180deg,rgba(0,0,0,0)_22%,rgba(10,145,255,1)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none">
+                  <img
+                    className="w-[72px] h-[72px] rounded-[50px] object-cover"
+                    alt="Client avatar"
+                    src={testimonial.avatar}
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
