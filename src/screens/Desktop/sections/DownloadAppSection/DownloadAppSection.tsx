@@ -7,7 +7,7 @@ export const DownloadAppSection = (): JSX.Element => {
     <section className="flex flex-col w-full items-start bg-white">
       <div className="relative w-full h-[743px] bg-[#0b82a71a]">
         <img
-          className="absolute w-[28.64%] top-[calc(50.00%_-_372px)] left-0 h-[425px]"
+          className="absolute w-[28.64%] top-[calc(50.00%_-_372px)] left-[calc(0%_-_142px)] h-[425px]"
           alt="Line"
           src="/line-2-2.svg"
         />

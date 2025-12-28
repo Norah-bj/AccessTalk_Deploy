@@ -1,5 +1,4 @@
 import { MessageCircleIcon } from "lucide-react";
-import React from "react";
 import { Badge } from "../../../../components/ui/badge";
 import { Card, CardContent } from "../../../../components/ui/card";
 
@@ -23,7 +22,7 @@ export const FeaturesSection = (): JSX.Element => {
     <section className="w-full bg-white">
       <div className="relative w-full bg-[#0b82a71a] py-[72px]">
         <img
-          className="absolute w-[28.64%] top-[calc(50%-186px)] left-0 h-[425px]"
+          className="absolute w-[28.64%] top-[calc(30%-186px)] left-[calc(0%-142px)] h-[425px]"
           alt="Line"
           src="/line-2.png"
         />
