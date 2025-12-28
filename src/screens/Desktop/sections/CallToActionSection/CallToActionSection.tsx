@@ -1,4 +1,3 @@
-import React from "react";
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
 
@@ -21,7 +20,7 @@ export const CallToActionSection = (): JSX.Element => {
     <section className="relative w-full min-h-[900px] py-8">
       <div className="absolute top-0 left-0 w-full h-full">
         <img
-          className="absolute w-[79.81%] top-[calc(50.00%_-_235px)] left-[24.88%] h-[900px]"
+          className="absolute w-[79.81%] top-[calc(15.00%_-_235px)] left-[30.88%] h-[900px]"
           alt="Line"
           src="/line-6.png"
         />
@@ -72,14 +71,14 @@ export const CallToActionSection = (): JSX.Element => {
         </header>
 
         <div className="grid grid-cols-2 gap-8 items-center mt-24">
-          <div className="space-y-12">
-            <div className="relative">
-              <div className="absolute top-[-67px] left-[-26px] w-[342px] h-[164px] rotate-[7.55deg]">
+          <div>
+            <div className="relative mb-16">
+              <div className="absolute top-[-55px] left-[30px] w-[342px] h-[164px] rotate-[7.55deg]">
                 <div className="absolute top-[37px] left-[31px] w-[263px] h-[89px] rounded-[131.33px/44.73px] border border-solid border-[#0c82a880] rotate-[-17.35deg]" />
                 <div className="absolute top-[22px] left-1.5 w-[330px] h-[113px] rounded-[164.96px/56.3px] border border-solid border-[#0c82a880] rotate-[-7.82deg]" />
               </div>
 
-              <div className="absolute top-[-39px] left-[338px] w-[291px] h-[139px]">
+              <div className="absolute top-[45px] left-[400px] w-[291px] h-[139px]">
                 <div className="absolute top-[18px] left-px w-[290px] h-[94px] rounded-[145.1px/46.99px] border border-solid border-[#0c82a880] rotate-[0.56deg]" />
                 <div className="absolute top-[23px] left-[7px] w-[261px] h-[93px] rounded-[130.61px/46.37px] border border-solid border-[#0c82a880] rotate-[-10.47deg]" />
               </div>
@@ -95,20 +94,16 @@ export const CallToActionSection = (): JSX.Element => {
               </h2>
             </div>
 
-            <div className="flex items-start gap-2.5">
+            <div className="flex gap-2.5 ml-16 mb-20">
               <Button className="bg-white rounded-[1000px] h-12 px-4 hover:bg-gray-100">
                 <img
                   className="w-5 h-5"
                   alt="Apple Store"
                   src="/image--download-btn-icon-.svg"
                 />
-                <div className="ml-2 h-[33px] flex items-center justify-center [font-family:'Roboto',Helvetica] font-normal text-black text-xs tracking-[0] leading-4">
-                  <span className="font-light">Download on the</span>
-                  <span className="[font-family:'Figtree',Helvetica] font-semibold text-base">
-                    {" "}
-                    <br />
-                  </span>
-                  <span className="font-semibold text-base">Apple Store</span>
+                <div className="ml-2 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
+                  <span className="font-light text-[10px] leading-tight">Download on the</span>
+                  <span className="font-semibold text-base leading-tight">Apple Store</span>
                 </div>
               </Button>
 
@@ -118,18 +113,14 @@ export const CallToActionSection = (): JSX.Element => {
                   alt="Google Play"
                   src="/mage-playstore.svg"
                 />
-                <div className="ml-2 flex items-center justify-center [font-family:'Roboto',Helvetica] font-normal text-black text-xs tracking-[0] leading-4">
-                  <span className="font-light">Get it on</span>
-                  <span className="font-semibold text-base">
-                    {" "}
-                    <br />
-                    Google play
-                  </span>
+                <div className="ml-2 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
+                  <span className="font-light text-[10px] leading-tight">Get it on</span>
+                  <span className="font-semibold text-base leading-tight">Google play</span>
                 </div>
               </Button>
             </div>
 
-            <Card className="bg-[#ffffff1a] rounded-[355.24px] border border-solid border-[#1ab4cc] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)]">
+            <Card className="bg-[#ffffff1a] ml-12 mt-16 rounded-[355.24px] border border-solid border-[#1ab4cc] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)]">
               <CardContent className="p-8">
                 <div className="grid grid-cols-3 gap-8">
                   {statistics.map((stat, index) => (
@@ -149,32 +140,10 @@ export const CallToActionSection = (): JSX.Element => {
 
           <div className="relative h-[463px]">
             <img
-              className="absolute top-[70px] left-0 w-[410px] h-[204px]"
-              alt="Frame"
-              src="/frame-1116606599.svg"
-            />
-
-            <img
-              className="absolute top-[90px] left-[31px] w-[433px] h-[374px]"
-              alt="Rectangle"
-              src="/rectangle-4293-1.svg"
-            />
-
-            <img
-              className="absolute top-[258px] left-[62px] w-[407px] h-32"
-              alt="Rectangle"
-              src="/rectangle-4292.svg"
-            />
-
-            <img
-              className="absolute top-px left-px w-[435px] h-[327px]"
+              className="w-full h-full object-contain"
               alt="Phone mockup"
-              src="/group-346.png"
+              src="/murahoneza.png"
             />
-
-            <div className="absolute top-[313px] left-[71px] w-[388px] rotate-[-7.87deg] [font-family:'Roboto',Helvetica] font-medium text-white text-xl text-center tracking-[0] leading-5 whitespace-nowrap">
-              Muraho neza? Twe tumeze neza. Mwirirwe.
-            </div>
           </div>
         </div>
       </div>
