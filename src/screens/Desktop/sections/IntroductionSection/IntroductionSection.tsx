@@ -205,33 +205,12 @@ export const IntroductionSection = (): JSX.Element => {
       <div className="flex flex-col items-center gap-10 w-full max-w-[942px]">
         <div className="flex items-center justify-center gap-[132px] w-full">
           <Card className="w-[448px] h-[341px] bg-[#ffffff1a] rounded-[50px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] border-0">
-            <CardContent className="relative p-0 w-full h-full">
-              <div className="relative top-[-11px] left-10 w-[371px] h-[364px]">
-                <img
-                  className="absolute top-[60px] left-0 w-[321px] h-[151px] rounded-[30px] object-cover"
-                  alt="Rectangle"
-                  src="/rectangle-4291.png"
-                />
-                <div className="absolute top-[168px] left-[69px] w-11 h-[19px] bg-[#d9d9d933] rounded-[20px] rotate-[-7.85deg]" />
-                <img
-                  className="absolute top-[72px] left-[25px] w-[339px] h-[293px]"
-                  alt="Rectangle"
-                  src="/rectangle-4293.svg"
-                />
-                <img
-                  className="absolute top-[202px] left-[49px] w-[318px] h-[100px]"
-                  alt="Rectangle"
-                  src="/rectangle-4292.svg"
-                />
-                <img
-                  className="absolute top-0 left-px w-[341px] h-64"
-                  alt="Group"
-                  src="/group-346-1.png"
-                />
-                <div className="absolute top-[245px] left-14 w-[304px] rotate-[-7.87deg] [font-family:'Roboto',Helvetica] font-medium text-white text-[15px] text-center tracking-[0] leading-[15px] whitespace-nowrap">
-                  Muraho neza? Twe tumeze neza. Mwirirwe.
-                </div>
-              </div>
+            <CardContent className="relative p-0 w-full h-full flex items-center justify-center">
+              <img
+                className="w-full h-full object-contain"
+                alt="Natural Kinyarwanda Voices"
+                src="/murahoneza.png"
+              />
             </CardContent>
           </Card>
 
@@ -275,7 +254,7 @@ export const IntroductionSection = (): JSX.Element => {
               <img
                 className="w-[312px] h-[234px] object-cover"
                 alt="Icons for"
-                src="/icons-for-accessibility-1170x878-removebg-preview-1.png"
+                src="/blueone.png"
               />
             </CardContent>
           </Card>
