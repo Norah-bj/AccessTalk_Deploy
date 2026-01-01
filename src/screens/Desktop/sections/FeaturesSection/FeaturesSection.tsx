@@ -20,7 +20,7 @@ const testimonials = [
 export const FeaturesSection = (): JSX.Element => {
   return (
     <section className="w-full bg-white">
-      <div className="relative w-full bg-[#0b82a71a] py-[72px]">
+      <div className="relative w-full bg-[#eafaff] py-[72px]">
         <img
           className="absolute w-[28.64%] top-[calc(30%-186px)] left-[calc(0%-142px)] h-[425px]"
           alt="Line"

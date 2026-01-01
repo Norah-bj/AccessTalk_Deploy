@@ -1,11 +1,10 @@
-import React from "react";
 
 export const TestimonialsSection = (): JSX.Element => {
   return (
     <section className="w-full bg-white">
-      <div className="relative w-full bg-[#0b82a71a] py-[105px] overflow-hidden">
+      <div className="relative w-full bg-[#eafaff] py-[105px] overflow-hidden">
         <img
-          className="absolute w-[28.64%] top-0 left-0 h-64 object-contain"
+          className="absolute w-[28.64%] top-0 left-[-124px] h-64 object-contain"
           alt="Line"
           src="/line-2-1.png"
         />
