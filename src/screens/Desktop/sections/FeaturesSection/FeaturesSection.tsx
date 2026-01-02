@@ -55,7 +55,7 @@ export const FeaturesSection = (): JSX.Element => {
                 key={index}
                 className="relative w-full max-w-[384.67px] h-[278px]"
               >
-                <Card className="absolute top-[50px] left-0 w-full h-[228px] rounded-[20px] border-[none] before:content-[''] before:absolute before:inset-0 before:p-0.5 before:rounded-[20px] before:[background:linear-gradient(180deg,rgba(6,87,153,0)_0%,rgba(10,145,255,1)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none">
+                <Card className="absolute top-[50px] left-0 w-full h-[228px] rounded-[20px] border-[none] before:content-[''] before:absolute before:inset-0 before:p-0.5 before:rounded-[20px] before:[background:linear-gradient(180deg,rgba(26,180,204,0)_0%,rgba(26,180,204,1)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none">
                   <CardContent className="pt-[80px] px-[82px] pb-6">
                     <p className="[font-family:'Roboto',Helvetica] font-normal text-black text-base text-center tracking-[0] leading-[normal]">
                       {testimonial.text}
@@ -63,7 +63,7 @@ export const FeaturesSection = (): JSX.Element => {
                   </CardContent>
                 </Card>
 
-                <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[100px] h-[100px] flex items-center justify-center rounded-[100px] border-[none] bg-[linear-gradient(180deg,rgba(99,127,153,0)_0%,rgba(164,211,255,1)_68%)] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-[100px] before:[background:linear-gradient(180deg,rgba(0,0,0,0)_22%,rgba(10,145,255,1)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none">
+                <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[100px] h-[100px] flex items-center justify-center rounded-[100px] border-[none] bg-[linear-gradient(180deg,rgba(26,180,204,0)_0%,rgba(174,237,247,1)_68%)] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-[100px] before:[background:linear-gradient(180deg,rgba(26,180,204,0)_22%,rgba(26,180,204,1)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none">
                   <img
                     className="w-[72px] h-[72px] rounded-[50px] object-cover"
                     alt="Client avatar"

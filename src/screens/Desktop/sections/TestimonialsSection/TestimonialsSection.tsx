@@ -1,4 +1,4 @@
-
+// scan to download app section
 export const TestimonialsSection = (): JSX.Element => {
   return (
     <section className="w-full bg-white">

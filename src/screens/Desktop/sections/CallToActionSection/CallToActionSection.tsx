@@ -1,6 +1,8 @@
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
 
+// Hero section
+
 const navigationItems = [
   { label: "Home", href: "#home" },
   { label: "About Us", href: "#about" },
@@ -29,7 +31,7 @@ export const CallToActionSection = (): JSX.Element => {
 
       <div className="relative max-w-[1580px] mx-auto px-4">
         <header className="flex items-center justify-between mb-16">
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-4 ml-12">
             <img
               className="w-[50px] h-[50px]"
               alt="AccessTalk Logo"
@@ -58,7 +60,7 @@ export const CallToActionSection = (): JSX.Element => {
             </div>
           </nav>
 
-          <Button className="bg-[#ffffff4c] rounded-[355.24px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] h-[72px] px-10 hover:bg-[#ffffff66]">
+          <Button className="bg-[#ffffff4c] rounded-[355.24px] backdrop-blur-[2.0px] mr-12 backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] h-[72px] px-10 hover:bg-[#ffffff66]">
             <span className="[font-family:'Roboto',Helvetica] font-medium text-white text-xl text-center tracking-[0] leading-5 whitespace-nowrap">
               Get our App
             </span>
