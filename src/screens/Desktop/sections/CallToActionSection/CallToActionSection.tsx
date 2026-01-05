@@ -106,9 +106,9 @@ export const CallToActionSection = (): JSX.Element => {
         </div>
       </header>
 
-      <div className="relative max-w-[1580px] mx-auto px-4 pt-[180px]">
-        {/* Added pt-[180px] to compensate for fixed header taking up space */}
-        <div className="grid grid-cols-2 gap-8 items-center mt-12">
+      <div className="relative max-w-[1580px] mx-auto px-4 pt-[220px]">
+        {/* Added pt-[220px] to push content down to end with screen height */}
+        <div className="grid grid-cols-2 gap-8 items-start mt-0">
           <div>
             <div className="relative mb-16">
               <div className="absolute top-[-55px] left-[30px] w-[342px] h-[164px] rotate-[7.55deg]">
@@ -165,26 +165,9 @@ export const CallToActionSection = (): JSX.Element => {
                 </div>
               </Button>
             </div>
-
-            <Card className="bg-[#ffffff1a] ml-12 mt-16 rounded-[355.24px] border border-solid border-[#1ab4cc] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)]">
-              <CardContent className="p-8">
-                <div className="grid grid-cols-3 gap-8">
-                  {statistics.map((stat, index) => (
-                    <div key={index} className="text-center">
-                      <div className="[font-family:'Roboto',Helvetica] font-medium text-white text-5xl tracking-[0] leading-[48px] whitespace-nowrap mb-2">
-                        {stat.value}
-                      </div>
-                      <div className="[font-family:'Roboto',Helvetica] font-medium text-white text-xl tracking-[0] leading-5 whitespace-nowrap">
-                        {stat.label}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
           </div>
 
-          <div className="relative h-[463px]">
+          <div className="relative h-[463px] -mt-28">
             <img
               className="w-full h-full object-contain"
               alt="Phone mockup"
@@ -192,6 +175,23 @@ export const CallToActionSection = (): JSX.Element => {
             />
           </div>
         </div>
+
+        <Card className="bg-[#ffffff1a] mx-auto w-fit mt-0 rounded-[355.24px] border border-solid border-[#1ab4cc] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)]">
+          <CardContent className="px-24 mx-8 py-8">
+            <div className="grid grid-cols-3 gap-24">
+              {statistics.map((stat, index) => (
+                <div key={index} className="text-center">
+                  <div className="[font-family:'Roboto',Helvetica] font-medium text-white text-5xl tracking-[0] leading-[48px] whitespace-nowrap mb-2">
+                    {stat.value}
+                  </div>
+                  <div className="[font-family:'Roboto',Helvetica] font-medium text-white text-xl tracking-[0] leading-5 whitespace-nowrap">
+                    {stat.label}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </CardContent>
+        </Card>
       </div>
     </section>
   );
