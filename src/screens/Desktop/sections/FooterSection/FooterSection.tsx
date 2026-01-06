@@ -2,6 +2,8 @@ import { Button } from "../../../../components/ui/button";
 import { Separator } from "../../../../components/ui/separator";
 import { Linkedin, Instagram, Youtube } from "lucide-react";
 
+//footer section
+
 // Custom X (Twitter) Icon
 const XIcon = ({ className }: { className?: string }) => (
   <svg
@@ -17,10 +19,10 @@ const XIcon = ({ className }: { className?: string }) => (
 );
 
 const companyLinks = [
-  { label: "About Us", href: "#" },
-  { label: "Features", href: "#" },
-  { label: "Testimonies", href: "#" },
-  { label: "Contact Us", href: "#" },
+  { label: "About Us", href: "#about" },
+  { label: "Features", href: "#features" },
+  { label: "Testimonies", href: "#reviews" },
+  { label: "Contact Us", href: "#contact" },
 ];
 
 const legalLinks = [
@@ -73,11 +75,13 @@ export const FooterSection = (): JSX.Element => {
                 Think it, speak it, it is done.
               </p>
 
-              <Button className="w-fit bg-[#1ab4cc] hover:bg-[#1ab4cc]/90 rounded-[800px] shadow-[0px_27px_96px_transparent,0px_24px_61px_#886dc208,0px_15px_15px_#886dc22b,0px_8px_4px_#886dc205] px-6 py-4 h-[46px]">
-                <span className="[font-family:'Figtree',Helvetica] font-semibold text-[#191521] text-sm">
-                  Download for free
-                </span>
-              </Button>
+              <a href="#download">
+                <Button className="w-fit bg-[#1ab4cc] hover:bg-[#1ab4cc]/90 rounded-[800px] shadow-[0px_27px_96px_transparent,0px_24px_61px_#886dc208,0px_15px_15px_#886dc22b,0px_8px_4px_#886dc205] px-6 py-4 h-[46px]">
+                  <span className="[font-family:'Figtree',Helvetica] font-semibold text-[#191521] text-sm">
+                    Download for free
+                  </span>
+                </Button>
+              </a>
             </div>
 
             <nav className="flex flex-col gap-4">

@@ -7,7 +7,7 @@ import { FadeIn } from "../../../../components/animations/FadeIn";
 
 export const DownloadAppSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col w-full items-start bg-white relative z-10">
+    <section id="about" className="scroll-mt-20 flex flex-col w-full items-start bg-white relative z-10">
       <div className="relative w-full h-[643px] bg-[#0b82a71a]">
         
         <FadeIn delay={0.4} duration={0.6} className="absolute w-[28.64%] top-[calc(50.00%_-_330px)] right-[86.22%] h-[425px]">
@@ -71,6 +71,7 @@ export const DownloadAppSection = (): JSX.Element => {
         </FadeIn>
 
         <FadeIn direction="down" delay={0.1} className="absolute top-[calc(50.00%_+_194px)] left-[193px]">
+        <a href="#download">
           <Button
             className="inline-flex items-center gap-[19px] px-[38px] py-6 bg-[#0000004c] rounded-[355.24px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] hover:bg-[#00000066] h-auto"
             variant="ghost"
@@ -80,6 +81,7 @@ export const DownloadAppSection = (): JSX.Element => {
             </span>
             <DownloadIcon className="w-6 h-6 text-black" />
           </Button>
+        </a>
         </FadeIn>
       </div>
     </section>

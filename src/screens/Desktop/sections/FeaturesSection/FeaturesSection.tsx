@@ -4,6 +4,8 @@ import { Card, CardContent } from "../../../../components/ui/card";
 import { FadeIn } from "../../../../components/animations/FadeIn";
 import { motion } from "framer-motion";
 
+//testimonials section
+
 const testimonials = [
   {
     avatar: "/download--3-.png",
@@ -21,7 +23,7 @@ const testimonials = [
 
 export const FeaturesSection = (): JSX.Element => {
   return (
-    <section className="w-full bg-white overflow-hidden">
+    <section id="reviews" className="scroll-mt-20 w-full bg-white overflow-hidden">
       <div className="relative w-full bg-[#eafaff] py-[72px]">
         <motion.img
           initial={{ opacity: 0, x: -50 }}

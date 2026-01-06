@@ -5,8 +5,16 @@ import { FeaturesSection } from "./sections/FeaturesSection";
 import { FooterSection } from "./sections/FooterSection";
 import { IntroductionSection } from "./sections/IntroductionSection";
 import { TestimonialsSection } from "./sections/TestimonialsSection";
+import { useEffect } from "react";
 
 export const Desktop = (): JSX.Element => {
+  useEffect(() => {
+    document.documentElement.style.scrollBehavior = "smooth";
+    return () => {
+      document.documentElement.style.scrollBehavior = "auto";
+    };
+  }, []);
+
   return (
     <div className="overflow-hidden [background:url(..//rectangle-4291.png)_50%_50%_/_cover] w-full min-w-[1440px] relative">
       <img

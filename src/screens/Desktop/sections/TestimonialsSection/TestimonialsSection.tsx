@@ -1,7 +1,8 @@
 // scan to download app section
+
 export const TestimonialsSection = (): JSX.Element => {
   return (
-    <section className="w-full bg-white">
+    <section id="download" className="scroll-mt-32 w-full bg-white">
       <div className="relative w-full bg-[#eafaff] py-[105px] overflow-hidden">
         <img
           className="absolute w-[28.64%] top-0 right-[86.22%] h-64 object-contain"

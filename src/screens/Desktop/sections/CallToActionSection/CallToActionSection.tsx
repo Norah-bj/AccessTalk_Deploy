@@ -33,7 +33,7 @@ export const CallToActionSection = (): JSX.Element => {
   }, []);
 
   return (
-    <section className="relative w-full min-h-[800px] py-8 overflow-hidden">
+    <section id="home" className="relative w-full min-h-[800px] py-8 overflow-hidden">
       <div className="absolute top-0 left-0 w-full h-full">
         <img
           className="absolute w-[79.81%] top-[calc(15.00%_-_235px)] left-[30.88%] h-[900px]"
@@ -118,16 +118,18 @@ export const CallToActionSection = (): JSX.Element => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              <Button className="bg-[#ffffff4c] rounded-[355.24px] backdrop-blur-[2.0px] mr-12 backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] h-[72px] px-10 hover:bg-[#ffffff66] transition-all">
-                <span className="[font-family:'Roboto',Helvetica] font-medium text-white text-xl text-center tracking-[0] leading-5 whitespace-nowrap">
-                  Get our App
-                </span>
-                <img
-                  className="w-6 h-6 ml-2"
-                  alt="Download"
-                  src="/material-symbols-download-rounded.svg"
-                />
-              </Button>
+              <a href="#download">
+                <Button className="bg-[#ffffff4c] rounded-[355.24px] backdrop-blur-[2.0px] mr-12 backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] h-[72px] px-10 hover:bg-[#ffffff66] transition-all">
+                  <span className="[font-family:'Roboto',Helvetica] font-medium text-white text-xl text-center tracking-[0] leading-5 whitespace-nowrap">
+                    Get our App
+                  </span>
+                  <img
+                    className="w-6 h-6 ml-2"
+                    alt="Download"
+                    src="/material-symbols-download-rounded.svg"
+                  />
+                </Button>
+              </a>
             </motion.div>
           </FadeIn>
         </div>

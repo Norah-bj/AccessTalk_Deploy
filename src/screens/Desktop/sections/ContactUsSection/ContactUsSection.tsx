@@ -3,11 +3,13 @@ import { Input } from "../../../../components/ui/input";
 import { Label } from "../../../../components/ui/label";
 import { Textarea } from "../../../../components/ui/textarea";
 
+//contact us section
+
 export const ContactUsSection = (): JSX.Element => {
   const glassInputStyles = "w-full bg-[#ffffff1a] border border-[#1ab4cc] rounded-[20px] backdrop-blur-sm text-white placeholder:text-gray-300 focus:ring-2 focus:ring-[#1ab4cc] focus:border-transparent transition-all duration-300 shadow-sm";
 
   return (
-    <section className="flex flex-col w-full items-center gap-12 px-4 py-16 relative overflow-hidden">
+    <section id="contact" className="scroll-mt-20 flex flex-col w-full items-center gap-12 px-4 py-16 relative overflow-hidden">
       {/* Badge */}
       <div className="relative inline-flex h-[58px] px-8 bg-[#ffffff1a] rounded-full border border-[#1ab4cc] backdrop-blur-sm items-center justify-center gap-3 shadow-lg">
         <img
