@@ -33,7 +33,7 @@ export const CallToActionSection = (): JSX.Element => {
   }, []);
 
   return (
-    <section className="relative w-full min-h-[900px] py-8 overflow-hidden">
+    <section className="relative w-full min-h-[800px] py-8 overflow-hidden">
       <div className="absolute top-0 left-0 w-full h-full">
         <img
           className="absolute w-[79.81%] top-[calc(15.00%_-_235px)] left-[30.88%] h-[900px]"
