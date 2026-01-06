@@ -38,7 +38,7 @@ export const IntroductionSection = (): JSX.Element => {
               Natural Kinyarwanda Voices / Ijwi Ry&#39; Ikinyarwanda Risanzwe
             </h3>
             <p className="[font-family:'Roboto',Helvetica] font-normal text-white text-xl tracking-[0] leading-5">
-              Read messages aloud...+ Soma ubutumwa mu ijwi...
+              Soma ubutumwa mu ijwi...
             </p>
           </div>
         </div>
