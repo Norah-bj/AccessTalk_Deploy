@@ -2,6 +2,8 @@ import { DownloadIcon, HomeIcon } from "lucide-react";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
 
+// about us section
+
 export const DownloadAppSection = (): JSX.Element => {
   return (
     <section className="flex flex-col w-full items-start bg-white">
