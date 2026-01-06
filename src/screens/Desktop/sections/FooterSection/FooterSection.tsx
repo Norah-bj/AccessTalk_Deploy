@@ -39,7 +39,7 @@ const supportLinks = [
 ];
 
 const footerBottomLinks = [
-  { label: "© Wispr Flow 2025", href: "#" },
+  { label: "© AccessTalk 2025", href: "#" },
   { label: "Terms", href: "#" },
   { label: "Privacy", href: "#" },
   { label: "Data Controls", href: "#" },

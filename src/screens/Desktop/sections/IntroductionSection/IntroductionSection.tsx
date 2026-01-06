@@ -6,10 +6,16 @@ import { TypewriterText } from "../../../../components/animations/TypewriterText
 
 export const IntroductionSection = (): JSX.Element => {
   return (
-    <section id="features" className="scroll-mt-20 flex flex-col w-full items-center gap-[34px] py-12">
+    <section id="features" className="scroll-mt-20 flex flex-col w-full items-center gap-[34px] py-12 relative overflow-hidden">
+      <img
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[708px] h-[2000px] pointer-events-none opacity-50"
+        alt="Background Frame"
+        src="/frame-1116606618.svg"
+      />
+      
       <Badge
         variant="outline"
-        className="h-[58px] px-[51px] bg-[#ffffff1a] rounded-[50px] border border-solid border-[#1ab4cc] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] flex items-center gap-3"
+        className="relative z-10 h-[58px] px-[51px] bg-[#ffffff1a] rounded-[50px] border border-solid border-[#1ab4cc] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] flex items-center gap-3"
       >
         <img className="w-6 h-6" alt="Tabler blocks" src="/tabler-blocks.svg" />
         <span className="[font-family:'Roboto',Helvetica] font-medium text-[#1ab4cc] text-2xl tracking-[0] leading-6 whitespace-nowrap">
@@ -17,12 +23,12 @@ export const IntroductionSection = (): JSX.Element => {
         </span>
       </Badge>
 
-      <h2 className="[font-family:'Roboto',Helvetica] font-medium text-[40px] text-center tracking-[0] leading-10">
+      <h2 className="relative z-10 [font-family:'Roboto',Helvetica] font-medium text-[40px] text-center tracking-[0] leading-10">
         <span className="text-white">Introducing Our </span>
         <span className="text-[#1ab4cc]">Features</span>
       </h2>
 
-      <div className="flex flex-col items-center gap-10 w-full max-w-[942px]">
+      <div className="relative z-10 flex flex-col items-center gap-10 w-full max-w-[942px]">
         <div className="flex items-center justify-center gap-[132px] w-full">
           <Card className="w-[448px] h-[341px] bg-[#ffffff1a] rounded-[50px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] border-0">
             <CardContent className="relative p-0 w-full h-full flex items-center justify-center">
