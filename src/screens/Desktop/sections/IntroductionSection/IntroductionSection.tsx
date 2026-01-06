@@ -1,5 +1,6 @@
 import { Badge } from "../../../../components/ui/badge";
 import { Card, CardContent } from "../../../../components/ui/card";
+import { TypewriterText } from "../../../../components/animations/TypewriterText";
 
 // features section
 
@@ -37,9 +38,11 @@ export const IntroductionSection = (): JSX.Element => {
             <h3 className="[font-family:'Roboto',Helvetica] font-medium text-white text-[32px] tracking-[0] leading-8 mb-[40px]">
               Natural Kinyarwanda Voices / Ijwi Ry&#39; Ikinyarwanda Risanzwe
             </h3>
-            <p className="[font-family:'Roboto',Helvetica] font-normal text-white text-xl tracking-[0] leading-5">
-              Soma ubutumwa mu ijwi...
-            </p>
+            <TypewriterText
+              className="[font-family:'Roboto',Helvetica] font-normal text-white text-xl tracking-[0] leading-5"
+              text="Soma ubutumwa mu ijwi..."
+              delay={0.2}
+            />
           </div>
         </div>
 
@@ -49,9 +52,11 @@ export const IntroductionSection = (): JSX.Element => {
               Offline Kinyarwanda Recognition / Gukomeza Ikinyarwanda Nta
               Intaneti
             </h3>
-            <p className="[font-family:'Roboto',Helvetica] font-normal text-white text-xl tracking-[0] leading-5">
-              Tanga amabwiriza nka &#39;Hamagara John&#39;...
-            </p>
+            <TypewriterText
+              className="[font-family:'Roboto',Helvetica] font-normal text-white text-xl tracking-[0] leading-5"
+              text="Tanga amabwiriza nka 'Hamagara John'..."
+              delay={0.2}
+            />
           </div>
 
           <Card className="w-[448px] h-[341px] bg-[#ffffff1a] rounded-[50px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] border-0">
@@ -82,23 +87,24 @@ export const IntroductionSection = (): JSX.Element => {
             <h3 className="[font-family:'Roboto',Helvetica] font-medium text-white text-[32px] tracking-[0] leading-8 mb-[44px]">
               Accessible to Everyone / Yakoreshwa n&apos;Abantu Bose
             </h3>
-            <p className="[font-family:'Roboto',Helvetica] font-normal text-white text-xl tracking-[0] leading-5">
-              Biroroshye kuyikoresha ...
-            </p>
+            <TypewriterText
+              className="[font-family:'Roboto',Helvetica] font-normal text-white text-xl tracking-[0] leading-5"
+              text="Biroroshye kuyikoresha ..."
+              delay={0.2}
+            />
           </div>
         </div>
 
         <div className="flex items-center gap-[116px] w-full">
           <div className="w-[380px]">
             <h3 className="[font-family:'Roboto',Helvetica] font-medium text-white text-[32px] tracking-[0] leading-8 mb-6">
-              Accessible on different devices.
+              Accessible on all devices. / Ishobora gukoreshwa ahantu hatandukanye
             </h3>
-            <p
-              className="[font-family:'Roboto',Helvetica] font
--normal text-white text-xl tracking-[0] leading-5"
-            >
-              Igikoresho cyose waba ufite ...
-            </p>
+            <TypewriterText
+              className="[font-family:'Roboto',Helvetica] font-normal text-white text-xl tracking-[0] leading-5"
+              text="Igikoresho cyose waba ufite ..."
+              delay={0.2}
+            />
           </div>
 
           <Card className="w-[448px] h-[341px] bg-[#ffffff1a] rounded-[50px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] border-0">
