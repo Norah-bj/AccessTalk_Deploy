@@ -200,47 +200,37 @@ export const CallToActionSection = (): JSX.Element => {
             </div>
 
             <FadeIn delay={0.8} className="flex gap-2.5 ml-16 mb-20">
-              <motion.div
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-              >
-                <Button className="bg-white rounded-[1000px] h-12 px-4 hover:bg-gray-100">
-                  <img
-                    className="w-5 h-5"
-                    alt="Apple Store"
-                    src="/image--download-btn-icon-.svg"
-                  />
-                  <div className="ml-2 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
-                    <span className="font-light text-[10px] leading-tight">
-                      Download on the
-                    </span>
-                    <span className="font-semibold text-base leading-tight">
-                      Apple Store
-                    </span>
-                  </div>
-                </Button>
-              </motion.div>
+              <div className="bg-white rounded-[1000px] h-12 px-4 flex items-center">
+                <img
+                  className="w-5 h-5"
+                  alt="Apple Store"
+                  src="/image--download-btn-icon-.svg"
+                />
+                <div className="ml-2 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
+                  <span className="font-light text-[10px] leading-tight">
+                    Download on the
+                  </span>
+                  <span className="font-semibold text-base leading-tight">
+                    Apple Store
+                  </span>
+                </div>
+              </div>
 
-              <motion.div
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-              >
-                <Button className="bg-white rounded-[1000px] h-12 px-[15px] py-[7px] hover:bg-gray-100">
-                  <img
-                    className="w-6 h-6"
-                    alt="Google Play"
-                    src="/mage-playstore.svg"
-                  />
-                  <div className="ml-2 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
-                    <span className="font-light text-[10px] leading-tight">
-                      Get it on
-                    </span>
-                    <span className="font-semibold text-base leading-tight">
-                      Google play
-                    </span>
-                  </div>
-                </Button>
-              </motion.div>
+              <div className="bg-white rounded-[1000px] h-12 px-[15px] py-[7px] flex items-center">
+                <img
+                  className="w-6 h-6"
+                  alt="Google Play"
+                  src="/mage-playstore.svg"
+                />
+                <div className="ml-2 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
+                  <span className="font-light text-[10px] leading-tight">
+                    Get it on
+                  </span>
+                  <span className="font-semibold text-base leading-tight">
+                    Google play
+                  </span>
+                </div>
+              </div>
             </FadeIn>
           </div>
 
