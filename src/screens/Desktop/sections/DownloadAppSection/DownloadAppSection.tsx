@@ -7,7 +7,7 @@ import { FadeIn } from "../../../../components/animations/FadeIn";
 
 export const DownloadAppSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col w-full items-start bg-white">
+    <section className="flex flex-col w-full items-start bg-white relative z-10">
       <div className="relative w-full h-[643px] bg-[#0b82a71a]">
         
         <FadeIn delay={0.4} duration={0.6} className="absolute w-[28.64%] top-[calc(50.00%_-_330px)] right-[86.22%] h-[425px]">
