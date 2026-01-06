@@ -5,15 +5,15 @@ import { Button } from "../../../../components/ui/button";
 export const DownloadAppSection = (): JSX.Element => {
   return (
     <section className="flex flex-col w-full items-start bg-white">
-      <div className="relative w-full h-[743px] bg-[#0b82a71a]">
+      <div className="relative w-full h-[643px] bg-[#0b82a71a]">
         <img
-          className="absolute w-[28.64%] top-[calc(50.00%_-_372px)] left-[calc(0%_-_142px)] h-[425px]"
+          className="absolute w-[28.64%] top-[calc(50.00%_-_330px)] right-[86.22%] h-[425px]"
           alt="Line"
           src="/line-2-2.svg"
         />
 
         <img
-          className="absolute w-[24.62%] top-[50.00%] left-[86.22%] h-[370px]"
+          className="absolute w-[24.62%] top-[calc(50.00%_-_65px)] left-[86.22%] h-[380px]"
           alt="Line"
           src="/line-3-2.svg"
         />
@@ -40,9 +40,9 @@ export const DownloadAppSection = (): JSX.Element => {
           <span className="text-black"> Us</span>
         </h2>
 
-        <p className="absolute top-[242px] left-[193px] w-[592px] [font-family:'Roboto',Helvetica] font-normal text-black text-2xl tracking-[0] leading-6">
-          <span className="font-medium leading-9">AccessTalk</span>
-          <span className="leading-9">
+        <p className="absolute top-[242px] left-[193px] w-[592px] [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0] leading-6">
+          <span className="font-medium leading-9 text-xl">AccessTalk</span>
+          <span className="leading-9 text-xl">
             {" "}
             is an AI-powered voice assistant built to empower visually impaired
             individuals in Rwanda.
@@ -55,7 +55,7 @@ export const DownloadAppSection = (): JSX.Element => {
         </p>
 
         <Button
-          className="inline-flex items-center gap-[19px] px-[38px] py-6 top-[calc(50.00%_+_184px)] left-[calc(50.00%_-_526px)] bg-[#0000004c] absolute rounded-[355.24px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] hover:bg-[#00000066] h-auto"
+          className="inline-flex items-center gap-[19px] px-[38px] py-6 top-[calc(50.00%_+_194px)] left-[193px] bg-[#0000004c] absolute rounded-[355.24px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] hover:bg-[#00000066] h-auto"
           variant="ghost"
         >
           <span className="[font-family:'Roboto',Helvetica] font-medium text-black text-xl text-center tracking-[0] leading-5 whitespace-nowrap">
