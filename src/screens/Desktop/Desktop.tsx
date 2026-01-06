@@ -35,7 +35,7 @@ export const Desktop = (): JSX.Element => {
       </AnimatePresence>
 
       {!isLoading && (
-        <div className="overflow-hidden [background:url(..//rectangle-4291.png)_50%_50%_/_cover] w-full min-w-[1440px] relative animate-in fade-in duration-700">
+        <div className="overflow-hidden [background:url(..//rectangle-4291.webp)_50%_50%_/_cover] w-full min-w-[1440px] relative animate-in fade-in duration-700">
           <Suspense fallback={<div className="min-h-screen bg-[#050917]" />}>
             <CallToActionSection />
             <DownloadAppSection />

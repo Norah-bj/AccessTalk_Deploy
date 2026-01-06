@@ -8,15 +8,15 @@ import { motion } from "framer-motion";
 
 const testimonials = [
   {
-    avatar: "/download--3-.png",
+    avatar: "/download--3-.webp",
     text: "AccessTalk changed the way I use my phone. I can now read my messages, call my friends, and even ask for directions — all by voice. It makes me feel independent.",
   },
   {
-    avatar: "/black-and-white-portrait.png",
+    avatar: "/black-and-white-portrait.webp",
     text: "My son uses AccessTalk every day. Before, he needed help to make a call. Now, he just speaks, and the app does the rest. It's made life easier for both of us.",
   },
   {
-    avatar: "/download--2-.png",
+    avatar: "/download--2-.webp",
     text: "AccessTalk is more than an app — it's inclusion in action. Finally, we have a voice assistant that understands Kinyarwanda and works offline. That's a game changer.",
   },
 ];
@@ -32,7 +32,7 @@ export const FeaturesSection = (): JSX.Element => {
           viewport={{ once: true }}
           className="absolute w-[28.64%] top-[calc(30%-186px)] left-[calc(0%-142px)] h-[425px]"
           alt="Line"
-          src="/line-2.png"
+          src="/line-2.webp"
         />
 
         <motion.img
@@ -42,7 +42,7 @@ export const FeaturesSection = (): JSX.Element => {
           viewport={{ once: true }}
           className="absolute w-[24.62%] top-1/2 left-[86.22%] h-[370px] -translate-y-1/2"
           alt="Line"
-          src="/line-3.png"
+          src="/line-3.webp"
         />
 
         <div className="flex flex-col items-center justify-center gap-[50px] max-w-[1196px] mx-auto px-4">

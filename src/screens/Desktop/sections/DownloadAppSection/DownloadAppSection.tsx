@@ -44,7 +44,7 @@ export const DownloadAppSection = (): JSX.Element => {
           <img
             className="w-full h-full object-contain"
             alt="Phone mockups"
-            src="/phones.png"
+            src="/phones.webp"
             loading="lazy"
           />
         </FadeIn>

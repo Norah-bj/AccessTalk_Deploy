@@ -63,7 +63,7 @@ export const FooterSection = (): JSX.Element => {
                 <img
                   className="w-[50px] h-[50px]"
                   alt="AccessTalk Logo"
-                  src="/group-342-1.png"
+                  src="/group-342-1.webp"
                   loading="lazy"
                 />
                 <div className="[font-family:'Roboto',Helvetica] font-medium text-3xl leading-[30px] whitespace-nowrap">

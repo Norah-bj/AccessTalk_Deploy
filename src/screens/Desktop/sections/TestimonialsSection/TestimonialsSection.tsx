@@ -7,14 +7,14 @@ export const TestimonialsSection = (): JSX.Element => {
         <img
           className="absolute w-[28.64%] top-0 right-[86.22%] h-64 object-contain"
           alt="Line"
-          src="/line-2-1.png"
+          src="/line-2-1.webp"
           loading="lazy"
         />
 
         <img
           className="absolute w-[24.62%] top-1/2 left-[86.22%] h-[223px] object-contain"
           alt="Line"
-          src="/line-3-1.png"
+          src="/line-3-1.webp"
           loading="lazy"
         />
 

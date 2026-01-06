@@ -38,7 +38,7 @@ export const CallToActionSection = (): JSX.Element => {
         <img
           className="absolute w-[79.81%] top-[calc(15.00%_-_235px)] left-[30.88%] h-[900px]"
           alt="Line"
-          src="/line-6.png"
+          src="/line-6.webp"
         />
         <motion.div
           animate={{
@@ -67,7 +67,9 @@ export const CallToActionSection = (): JSX.Element => {
             <img
               className="w-[50px] h-[50px]"
               alt="AccessTalk Logo"
-              src="/group-342.png"
+              src="/group-342.webp"
+              width="50"
+              height="50"
             />
             <h1 className="font-medium text-transparent text-3xl leading-[30px] whitespace-nowrap [font-family:'Roboto',Helvetica] text-center tracking-[0]">
               <span className="text-white">Access</span>
@@ -127,6 +129,8 @@ export const CallToActionSection = (): JSX.Element => {
                     className="w-6 h-6 ml-2"
                     alt="Download"
                     src="/material-symbols-download-rounded.svg"
+                    width="24"
+                    height="24"
                   />
                 </Button>
               </a>
@@ -205,6 +209,8 @@ export const CallToActionSection = (): JSX.Element => {
                   className="w-5 h-5"
                   alt="Apple Store"
                   src="/image--download-btn-icon-.svg"
+                  width="20"
+                  height="20"
                 />
                 <div className="ml-2 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
                   <span className="font-light text-[10px] leading-tight">
@@ -221,6 +227,8 @@ export const CallToActionSection = (): JSX.Element => {
                   className="w-6 h-6"
                   alt="Google Play"
                   src="/mage-playstore.svg"
+                  width="24"
+                  height="24"
                 />
                 <div className="ml-2 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
                   <span className="font-light text-[10px] leading-tight">
@@ -247,7 +255,10 @@ export const CallToActionSection = (): JSX.Element => {
             <img
               className="w-full h-full object-contain"
               alt="Phone mockup"
-              src="/murahoneza.png"
+              src="/murahoneza.webp"
+              // @ts-ignore
+              fetchPriority="high"
+              loading="eager"
             />
           </motion.div>
         </div>
