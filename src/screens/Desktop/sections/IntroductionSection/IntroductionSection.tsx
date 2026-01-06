@@ -36,6 +36,7 @@ export const IntroductionSection = (): JSX.Element => {
                 className="w-full h-full object-contain"
                 alt="Natural Kinyarwanda Voices"
                 src="/murahoneza.png"
+                loading="lazy"
               />
             </CardContent>
           </Card>
@@ -72,6 +73,7 @@ export const IntroductionSection = (): JSX.Element => {
                   className="w-full h-full object-contain"
                   alt="Phone mockups"
                   src="/phones.png"
+                  loading="lazy"
                 />
               </div>
             </CardContent>
@@ -85,6 +87,7 @@ export const IntroductionSection = (): JSX.Element => {
                 className="w-[312px] h-[234px] object-cover"
                 alt="Icons for"
                 src="/blueone.png"
+                loading="lazy"
               />
             </CardContent>
           </Card>
@@ -119,6 +122,7 @@ export const IntroductionSection = (): JSX.Element => {
                 className="w-[351px] h-[311px] object-cover"
                 alt="Element"
                 src="/20251002-1330-digital-device-mockups-remix-01k6jaww13fwtazes551x.png"
+                loading="lazy"
               />
             </CardContent>
           </Card>

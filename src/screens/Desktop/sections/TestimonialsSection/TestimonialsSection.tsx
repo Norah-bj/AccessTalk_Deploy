@@ -8,12 +8,14 @@ export const TestimonialsSection = (): JSX.Element => {
           className="absolute w-[28.64%] top-0 right-[86.22%] h-64 object-contain"
           alt="Line"
           src="/line-2-1.png"
+          loading="lazy"
         />
 
         <img
           className="absolute w-[24.62%] top-1/2 left-[86.22%] h-[223px] object-contain"
           alt="Line"
           src="/line-3-1.png"
+          loading="lazy"
         />
 
         <div className="flex items-center justify-center gap-[140px] px-4 mx-auto max-w-[1010px]">
@@ -21,6 +23,7 @@ export const TestimonialsSection = (): JSX.Element => {
             className="w-[238px] h-[238px] flex-shrink-0"
             alt="QR Code"
             src="/frame-1116606621.svg"
+            loading="lazy"
           />
 
           <p className="w-[424px] [font-family:'Roboto',Helvetica] font-medium text-[40px] text-center leading-10">

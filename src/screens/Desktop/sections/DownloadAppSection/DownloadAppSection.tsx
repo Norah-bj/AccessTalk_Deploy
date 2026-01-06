@@ -15,6 +15,7 @@ export const DownloadAppSection = (): JSX.Element => {
             className="w-full h-full"
             alt="Line"
             src="/line-2-2.svg"
+            loading="lazy"
           />
         </FadeIn>
 
@@ -23,6 +24,7 @@ export const DownloadAppSection = (): JSX.Element => {
             className="w-full h-full"
             alt="Line"
             src="/line-3-2.svg"
+            loading="lazy"
           />
         </FadeIn>
 
@@ -43,6 +45,7 @@ export const DownloadAppSection = (): JSX.Element => {
             className="w-full h-full object-contain"
             alt="Phone mockups"
             src="/phones.png"
+            loading="lazy"
           />
         </FadeIn>
 
