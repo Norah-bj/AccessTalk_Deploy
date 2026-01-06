@@ -1,5 +1,6 @@
 import { Button } from "../../../../components/ui/button";
 import { Separator } from "../../../../components/ui/separator";
+import { Linkedin, Twitter, Instagram, Youtube } from "lucide-react";
 
 const companyLinks = [
   { label: "About Us", href: "#" },
@@ -26,6 +27,13 @@ const footerBottomLinks = [
   { label: "Terms", href: "#" },
   { label: "Privacy", href: "#" },
   { label: "Data Controls", href: "#" },
+];
+
+const socialLinks = [
+  { icon: Linkedin, href: "#", label: "LinkedIn" },
+  { icon: Twitter, href: "#", label: "X (Twitter)" },
+  { icon: Instagram, href: "#", label: "Instagram" },
+  { icon: Youtube, href: "#", label: "YouTube" },
 ];
 
 export const FooterSection = (): JSX.Element => {
@@ -122,11 +130,20 @@ export const FooterSection = (): JSX.Element => {
             ))}
           </div>
 
-          <img
-            className="w-36 h-6"
-            alt="Social media links"
-            src="/div--w-layout-grid-.svg"
-          />
+          <div className="flex items-center gap-6">
+            {socialLinks.map(({ icon: Icon, href, label }) => (
+              <a
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#1ab4cc] hover:text-[#1ab4cc]/80 transition-colors"
+                aria-label={label}
+              >
+                <Icon className="w-6 h-6" />
+              </a>
+            ))}
+          </div>
         </div>
       </div>
     </footer>
