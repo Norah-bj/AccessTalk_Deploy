@@ -1,8 +1,9 @@
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
 import { useEffect, useState } from "react";
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import { FadeIn } from "../../../../components/animations/FadeIn";
+import { Menu, X } from "lucide-react";
 
 // Hero section
 
@@ -22,6 +23,7 @@ const statistics = [
 
 export const CallToActionSection = (): JSX.Element => {
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -63,7 +65,7 @@ export const CallToActionSection = (): JSX.Element => {
         }`}
       >
         <div className="max-w-[1580px] mx-auto px-4 flex items-center justify-between">
-          <FadeIn direction="right" className="flex items-center gap-4 ml-12">
+          <FadeIn direction="right" className="flex items-center gap-4 ml-[5px] lg:ml-12">
             <img
               className="w-[50px] h-[50px]"
               alt="AccessTalk Logo"
@@ -77,7 +79,7 @@ export const CallToActionSection = (): JSX.Element => {
             </h1>
           </FadeIn>
 
-          <nav className="flex-1 flex justify-center">
+          <nav className="flex-1 hidden lg:flex justify-center">
             {/* Modified container: remove overly specific rounded/bg styles when scrolled for cleaner look, 
                 or keep them but adjust. Let's keep the pill shape but make it cleaner in fixed mode?
                 Actually, the user asked for a "cool" effect. 
@@ -115,7 +117,7 @@ export const CallToActionSection = (): JSX.Element => {
             </div>
           </nav>
 
-          <FadeIn direction="left" delay={0.4}>
+          <FadeIn direction="left" delay={0.4} className="hidden xl:block">
             <motion.div
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
@@ -136,8 +138,77 @@ export const CallToActionSection = (): JSX.Element => {
               </a>
             </motion.div>
           </FadeIn>
+
+          {/* Mobile Menu Toggle */}
+          <button
+            className="lg:hidden text-white z-50 p-2"
+            onClick={() => setIsMobileMenuOpen(true)}
+            aria-label="Open menu"
+          >
+            <Menu className="w-8 h-8" />
+          </button>
         </div>
       </header>
+
+      {/* Mobile Menu Overlay - Moved outside header to prevent clipping */}
+      <AnimatePresence>
+            {isMobileMenuOpen && (
+              <>
+                {/* Backdrop */}
+                <motion.div
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
+                  className="fixed inset-0 z-[100] bg-black/70 backdrop-blur-sm"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                />
+                
+                {/* Sidebar */}
+                <motion.div
+                  initial={{ x: "100%" }}
+                  animate={{ x: 0 }}
+                  exit={{ x: "100%" }}
+                  transition={{ type: "spring", damping: 25, stiffness: 200 }}
+                  className="fixed top-0 right-0 bottom-0 w-[320px] sm:w-[400px] z-[110] bg-[#050917] flex flex-col items-center justify-center gap-8 shadow-2xl border-l border-[#1ab4cc]/20"
+                >
+                  <button
+                    className="absolute top-8 right-8 text-white p-2 hover:bg-white/10 rounded-full transition-colors"
+                    onClick={() => setIsMobileMenuOpen(false)}
+                  >
+                    <X className="w-8 h-8" />
+                  </button>
+
+                  <nav className="flex flex-col items-center gap-8">
+                    {navigationItems.map((item, index) => (
+                      <a
+                        key={index}
+                        href={item.href}
+                        onClick={() => setIsMobileMenuOpen(false)}
+                        className="[font-family:'Roboto',Helvetica] font-medium text-white text-2xl tracking-[0] hover:text-[#1ab4cc] transition-colors"
+                      >
+                        {item.label}
+                      </a>
+                    ))}
+                  </nav>
+
+                  <a href="#download" onClick={() => setIsMobileMenuOpen(false)}>
+                    <Button className="bg-[#ffffff4c] rounded-[355.24px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] h-[64px] px-10 hover:bg-[#ffffff66] transition-all">
+                      <span className="[font-family:'Roboto',Helvetica] font-medium text-white text-xl text-center tracking-[0] leading-5 whitespace-nowrap">
+                        Get our App
+                      </span>
+                      <img
+                        className="w-6 h-6 ml-2"
+                        alt="Download"
+                        src="/material-symbols-download-rounded.svg"
+                        width="24"
+                        height="24"
+                      />
+                    </Button>
+                  </a>
+                </motion.div>
+              </>
+            )}
+      </AnimatePresence>
 
       <div className="relative max-w-[1580px] mx-auto px-4 pt-[220px]">
         {/* Added pt-[220px] to push content down to end with screen height */}
