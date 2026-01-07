@@ -35,7 +35,7 @@ export const CallToActionSection = (): JSX.Element => {
   }, []);
 
   return (
-    <section id="home" className="relative w-full min-h-[800px] py-8 overflow-hidden">
+    <section id="home" className="relative w-full pt-8 pb-4 lg:pb-8 overflow-hidden">
       <div className="absolute top-0 left-0 w-full h-full">
         {/* Combined wavy line and ellipse image */}
         <img
@@ -198,7 +198,7 @@ export const CallToActionSection = (): JSX.Element => {
             )}
       </AnimatePresence>
 
-      <div className="relative max-w-[1580px] mx-auto px-4 pt-[120px] lg:pt-[200px]">
+      <div className="relative max-w-[1580px] mx-auto px-4 pt-[100px] lg:pt-[200px]">
         {/* Responsive grid: stacks on sm/xs, 2 cols on md+ */}
         <div className="flex flex-col md:grid md:grid-cols-[1.1fr_0.9fr] lg:grid-cols-[1.2fr_0.8fr] gap-12 md:gap-8 items-center md:items-start mt-0">
           <div className="flex flex-col items-center md:items-start w-full">
