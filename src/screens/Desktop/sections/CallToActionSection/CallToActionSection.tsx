@@ -205,7 +205,7 @@ export const CallToActionSection = (): JSX.Element => {
             <div className="relative mb-8 md:mb-16 w-full max-w-[650px]">
               {/* Scale decorative ellipses for smaller screens */}
               <FadeIn delay={0.2}>
-                <div className="absolute top-[-45px] left-[20px] w-[340px] h-[164px] rotate-[7.55deg]">
+                <div className="absolute top-[-45px] left-[20px] w-[340px] h-[164px] rotate-[7.55deg] scale-[0.8] sm:scale-[0.9] md:scale-100 origin-top-left">
                   <motion.div
                     animate={{ rotate: [-17.35, -15, -17.35] }}
                     transition={{
@@ -324,15 +324,15 @@ export const CallToActionSection = (): JSX.Element => {
         </div>
 
         <FadeIn delay={0.6} direction="up" className="w-full px-4 sm:px-0">
-          <Card className="bg-[#ffffff10] mx-auto w-full md:w-fit mt-8 md:mt-0 rounded-2xl md:rounded-[355.24px] border border-solid border-[#1ab4cc]/40 backdrop-blur-[4px] backdrop-brightness-[110%] shadow-2xl relative z-10">
-            <CardContent className="px-4 sm:px-10 lg:px-20 py-6 md:py-10">
+          <Card className="bg-[#ffffff1a] mx-auto w-full md:w-fit mt-8 md:mt-0 rounded-[100px] md:rounded-[355.24px] border border-solid border-[#1ab4cc] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] relative z-10">
+            <CardContent className="px-6 sm:px-10 lg:px-20 py-6 md:py-10">
               <div className="flex flex-col sm:flex-row justify-around md:grid md:grid-cols-3 gap-8 sm:gap-12 lg:gap-24">
                 {statistics.map((stat, index) => (
                   <div key={index} className="text-center">
                     <div className="[font-family:'Roboto',Helvetica] font-bold text-white text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-tight mb-1">
                       {stat.value}
                     </div>
-                    <div className="[font-family:'Roboto',Helvetica] font-medium text-[#1ab4cc] text-xs sm:text-sm lg:text-lg tracking-wide uppercase">
+                    <div className="[font-family:'Roboto',Helvetica] font-medium text-white text-sm sm:text-base lg:text-xl tracking-[0] leading-5 whitespace-nowrap">
                       {stat.label}
                     </div>
                   </div>
