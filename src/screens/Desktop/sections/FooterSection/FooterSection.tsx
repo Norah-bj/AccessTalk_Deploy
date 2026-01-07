@@ -56,8 +56,8 @@ export const FooterSection = (): JSX.Element => {
   return (
     <footer className="flex flex-col w-full items-center">
       <div className="w-full rounded-[40px]">
-        <div className="w-full max-w-[1138px] mx-auto pt-20 pb-0">
-          <div className="grid grid-cols-1 md:grid-cols-[416px_auto_auto_auto] gap-8 mb-16">
+        <div className="w-full max-w-[1138px] mx-auto pt-20 pb-0 px-4">
+          <div className="grid grid-cols-1 min-[600px]:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr] gap-x-8 gap-y-12 lg:gap-8 mb-16">
             <div className="flex flex-col gap-6">
               <div className="flex items-center gap-4 h-[50px]">
                 <img
@@ -133,7 +133,7 @@ export const FooterSection = (): JSX.Element => {
         </div>
       </div>
 
-      <div className="w-full max-w-[1138px] mx-auto">
+      <div className="w-full max-w-[1138px] mx-auto px-4">
         <Separator className="bg-[#f5f5f566] mb-6" />
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 pb-4">

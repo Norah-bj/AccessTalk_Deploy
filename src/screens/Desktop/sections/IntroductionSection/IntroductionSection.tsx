@@ -28,9 +28,9 @@ export const IntroductionSection = (): JSX.Element => {
         <span className="text-[#1ab4cc]">Features</span>
       </h2>
 
-      <div className="relative z-10 flex flex-col items-center gap-10 w-full max-w-[942px]">
-        <div className="flex items-center justify-center gap-[132px] w-full">
-          <Card className="w-[448px] h-[341px] bg-[#ffffff1a] rounded-[50px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] border-0">
+      <div className="relative z-10 flex flex-col items-center gap-10 w-full max-w-[942px] px-4">
+        <div className="flex flex-col lg:flex-row items-center justify-center gap-10 lg:gap-[132px] w-full">
+          <Card className="w-full max-w-[448px] h-[341px] bg-[#ffffff1a] rounded-[50px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] border-0">
             <CardContent className="relative p-0 w-full h-full flex items-center justify-center">
               <img
                 className="w-full h-full object-contain"
@@ -41,8 +41,8 @@ export const IntroductionSection = (): JSX.Element => {
             </CardContent>
           </Card>
 
-          <div className="w-[358px]">
-            <h3 className="[font-family:'Roboto',Helvetica] font-medium text-white text-[32px] tracking-[0] leading-8 mb-[40px]">
+          <div className="w-full lg:w-[358px] text-center lg:text-left">
+            <h3 className="[font-family:'Roboto',Helvetica] font-medium text-white text-[24px] lg:text-[32px] tracking-[0] leading-8 mb-[20px] lg:mb-[40px]">
               Natural Kinyarwanda Voices / Ijwi Ry&#39; Ikinyarwanda Risanzwe
             </h3>
             <TypewriterText
@@ -53,9 +53,9 @@ export const IntroductionSection = (): JSX.Element => {
           </div>
         </div>
 
-        <div className="flex items-center justify-center gap-[100px] w-full">
-          <div className="w-[396px]">
-            <h3 className="[font-family:'Roboto',Helvetica] font-medium text-white text-[32px] tracking-[0] leading-8 mb-[50px]">
+        <div className="flex flex-col-reverse lg:flex-row items-center justify-center gap-10 lg:gap-[100px] w-full">
+          <div className="w-full lg:w-[396px] text-center lg:text-left">
+            <h3 className="[font-family:'Roboto',Helvetica] font-medium text-white text-[24px] lg:text-[32px] tracking-[0] leading-8 mb-[20px] lg:mb-[50px]">
               Offline Kinyarwanda Recognition / Gukomeza Ikinyarwanda Nta
               Intaneti
             </h3>
@@ -66,9 +66,9 @@ export const IntroductionSection = (): JSX.Element => {
             />
           </div>
 
-          <Card className="w-[448px] h-[341px] bg-[#ffffff1a] rounded-[50px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] border-0">
-            <CardContent className="relative p-0 w-full h-full overflow-hidden">
-              <div className="relative top-[19px] left-[82px] w-[285px] h-[304px]">
+          <Card className="w-full max-w-[448px] h-[341px] bg-[#ffffff1a] rounded-[50px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] border-0">
+            <CardContent className="relative p-0 w-full h-full overflow-hidden flex items-center justify-center">
+              <div className="relative w-full h-full max-w-[285px] max-h-[304px]">
                 <img
                   className="w-full h-full object-contain"
                   alt="Phone mockups"
@@ -80,11 +80,11 @@ export const IntroductionSection = (): JSX.Element => {
           </Card>
         </div>
 
-        <div className="flex items-center justify-center gap-[109px] w-full">
-          <Card className="w-[448px] h-[341px] bg-[#ffffff1a] rounded-[50px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] border-0">
+        <div className="flex flex-col lg:flex-row items-center justify-center gap-10 lg:gap-[109px] w-full">
+          <Card className="w-full max-w-[448px] h-[341px] bg-[#ffffff1a] rounded-[50px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] border-0">
             <CardContent className="relative p-0 w-full h-full flex items-center justify-center">
               <img
-                className="w-[312px] h-[234px] object-cover"
+                className="w-full h-full object-contain max-w-[312px] max-h-[234px]"
                 alt="Icons for"
                 src="/blueone.webp"
                 loading="lazy"
@@ -92,8 +92,8 @@ export const IntroductionSection = (): JSX.Element => {
             </CardContent>
           </Card>
 
-          <div className="w-[380px]">
-            <h3 className="[font-family:'Roboto',Helvetica] font-medium text-white text-[32px] tracking-[0] leading-8 mb-[44px]">
+          <div className="w-full text-center lg:text-left">
+            <h3 className="[font-family:'Roboto',Helvetica] font-medium text-white text-[24px] lg:text-[32px] tracking-[0] leading-8 mb-[20px] lg:mb-[44px]">
               Accessible to Everyone / Yakoreshwa n&apos;Abantu Bose
             </h3>
             <TypewriterText
@@ -104,9 +104,9 @@ export const IntroductionSection = (): JSX.Element => {
           </div>
         </div>
 
-        <div className="flex items-center gap-[116px] w-full">
-          <div className="w-[380px]">
-            <h3 className="[font-family:'Roboto',Helvetica] font-medium text-white text-[32px] tracking-[0] leading-8 mb-6">
+        <div className="flex flex-col-reverse lg:flex-row items-center gap-10 lg:gap-[116px] w-full">
+          <div className="w-full text-center lg:text-left">
+            <h3 className="[font-family:'Roboto',Helvetica] font-medium text-white text-[24px] lg:text-[32px] tracking-[0] leading-8 mb-6">
               Accessible on all devices. / Ishobora gukoreshwa ahantu hatandukanye
             </h3>
             <TypewriterText
@@ -116,10 +116,10 @@ export const IntroductionSection = (): JSX.Element => {
             />
           </div>
 
-          <Card className="w-[448px] h-[341px] bg-[#ffffff1a] rounded-[50px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] border-0">
+          <Card className="w-full max-w-[448px] h-[341px] bg-[#ffffff1a] rounded-[50px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] border-0">
             <CardContent className="relative p-0 w-full h-full flex items-center justify-center">
               <img
-                className="w-[351px] h-[311px] object-cover"
+                className="w-full h-full object-contain max-w-[351px] max-h-[311px]"
                 alt="Element"
                 src="/20251002-1330-digital-device-mockups-remix-01k6jaww13fwtazes551x.webp"
                 loading="lazy"
