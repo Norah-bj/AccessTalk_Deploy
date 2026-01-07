@@ -37,23 +37,11 @@ export const CallToActionSection = (): JSX.Element => {
   return (
     <section id="home" className="relative w-full min-h-[800px] py-8 overflow-hidden">
       <div className="absolute top-0 left-0 w-full h-full">
+        {/* Combined wavy line and ellipse image */}
         <img
-          className="absolute w-[79.81%] top-[calc(15.00%_-_235px)] left-[30.88%] h-[900px]"
-          alt="Line"
-          src="/line-6.webp"
-        />
-        <motion.div
-          animate={{
-            y: [0, -20, 0],
-            rotate: [59.45, 62, 59.45],
-            filter: ["blur(25px)", "blur(30px)", "blur(25px)"],
-          }}
-          transition={{
-            duration: 8,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-          className="absolute top-[480px] right-[673px] w-[605px] h-[166px] bg-[#010610] rounded-[302.69px/83px] rotate-[59.45deg] blur-[25px]"
+          className="absolute w-[89.81%] top-[calc(15.00%_-_365px)] left-[29.88%] h-[1100px] object-contain"
+          alt="Wavy line with ellipse effect"
+          src="/Group 364.png"
         />
       </div>
 
@@ -210,13 +198,13 @@ export const CallToActionSection = (): JSX.Element => {
             )}
       </AnimatePresence>
 
-      <div className="relative max-w-[1580px] mx-auto px-4 pt-[220px]">
+      <div className="relative max-w-[1580px] mx-auto px-4 pt-[200px]">
         {/* Added pt-[220px] to push content down to end with screen height */}
         <div className="grid grid-cols-2 gap-8 items-start mt-0">
           <div>
             <div className="relative mb-16">
               <FadeIn delay={0.2}>
-                <div className="absolute top-[-55px] left-[30px] w-[342px] h-[164px] rotate-[7.55deg]">
+                <div className="absolute top-[-45px] left-[20px] w-[340px] h-[164px] rotate-[7.55deg]">
                   <motion.div
                     animate={{ rotate: [-17.35, -15, -17.35] }}
                     transition={{
@@ -224,7 +212,7 @@ export const CallToActionSection = (): JSX.Element => {
                       repeat: Infinity,
                       ease: "easeInOut",
                     }}
-                    className="absolute top-[37px] left-[31px] w-[263px] h-[89px] rounded-[131.33px/44.73px] border border-solid border-[#0c82a880] rotate-[-17.35deg]"
+                    className="absolute top-[37px] left-[6px] w-[310px] h-[89px] rounded-[131.33px/44.73px] border border-solid border-[#0c82a880] rotate-[-17.35deg]"
                   />
                   <motion.div
                     animate={{ rotate: [-7.82, -10, -7.82] }}
@@ -239,7 +227,7 @@ export const CallToActionSection = (): JSX.Element => {
               </FadeIn>
 
               <FadeIn delay={0.4}>
-                <div className="absolute top-[45px] left-[400px] w-[291px] h-[139px]">
+                <div className="absolute top-[45px] left-[360px] w-[291px] h-[139px]">
                   <motion.div
                     animate={{ rotate: [0.56, 3, 0.56] }}
                     transition={{
@@ -274,7 +262,7 @@ export const CallToActionSection = (): JSX.Element => {
               </FadeIn>
             </div>
 
-            <FadeIn delay={0.8} className="flex gap-2.5 ml-16 mb-20">
+            <FadeIn delay={0.8} className="flex gap-2.5 ml-8 mb-20">
               <div className="bg-white rounded-[1000px] h-12 px-4 flex items-center">
                 <img
                   className="w-5 h-5"
@@ -321,7 +309,7 @@ export const CallToActionSection = (): JSX.Element => {
               delay: 0.5,
               ease: [0.25, 0.25, 0.25, 0.75],
             }}
-            className="relative h-[463px] -mt-28"
+            className="relative h-[463px] -mt-36"
           >
             <img
               className="w-full h-full object-contain"
@@ -336,7 +324,7 @@ export const CallToActionSection = (): JSX.Element => {
 
         <FadeIn delay={0.6} direction="up">
           <Card className="bg-[#ffffff1a] mx-auto w-fit mt-0 rounded-[355.24px] border border-solid border-[#1ab4cc] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)]">
-            <CardContent className="px-24 mx-8 py-8">
+            <CardContent className="px-20 mx-8 py-8">
               <div className="grid grid-cols-3 gap-24">
                 {statistics.map((stat, index) => (
                   <div key={index} className="text-center">
