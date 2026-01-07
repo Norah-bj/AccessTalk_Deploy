@@ -8,7 +8,7 @@ import { FadeIn } from "../../../../components/animations/FadeIn";
 export const DownloadAppSection = (): JSX.Element => {
   return (
     <section id="about" className="scroll-mt-20 flex flex-col w-full items-start bg-white relative z-10 overflow-hidden">
-      <div className="relative w-full py-16 lg:py-24 bg-[#0b82a71a]">
+      <div className="relative w-full py-8 lg:py-12 px-12 lg:px-28 bg-[#0b82a71a]">
         
         {/* Background Lines - Hidden on mobile */}
         <FadeIn delay={0.4} duration={0.6} className="hidden lg:block absolute w-[28.64%] top-[calc(50.00%_-_330px)] right-[86.22%] h-[425px]">
@@ -45,7 +45,7 @@ export const DownloadAppSection = (): JSX.Element => {
           </FadeIn>
 
           {/* Content Grid - Stacks on mobile, side-by-side on desktop */}
-          <div className="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-4 lg:px-12">
             
             {/* Text Content */}
             <div className="flex flex-col items-center lg:items-start text-center lg:text-left w-full lg:w-1/2 order-2 lg:order-1">
