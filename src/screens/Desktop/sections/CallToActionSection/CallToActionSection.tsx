@@ -41,7 +41,7 @@ export const CallToActionSection = (): JSX.Element => {
         <img
           className="absolute w-[89.81%] top-[calc(15.00%_-_365px)] sm:block hidden left-[29.88%] h-[1100px] object-contain"
           alt="Wavy line with ellipse effect"
-          src="/Group 364.png"
+          src="/Group 364.webp"
         />
       </div>
 
