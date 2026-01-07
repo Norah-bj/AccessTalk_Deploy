@@ -39,7 +39,7 @@ export const CallToActionSection = (): JSX.Element => {
       <div className="absolute top-0 left-0 w-full h-full">
         {/* Combined wavy line and ellipse image */}
         <img
-          className="absolute w-[89.81%] top-[calc(15.00%_-_365px)] left-[29.88%] h-[1100px] object-contain"
+          className="absolute w-[89.81%] top-[calc(15.00%_-_365px)] sm:block hidden left-[29.88%] h-[1100px] object-contain"
           alt="Wavy line with ellipse effect"
           src="/Group 364.png"
         />
@@ -198,11 +198,12 @@ export const CallToActionSection = (): JSX.Element => {
             )}
       </AnimatePresence>
 
-      <div className="relative max-w-[1580px] mx-auto px-4 pt-[200px]">
-        {/* Added pt-[220px] to push content down to end with screen height */}
-        <div className="grid grid-cols-2 gap-8 items-start mt-0">
-          <div>
-            <div className="relative mb-16">
+      <div className="relative max-w-[1580px] mx-auto px-4 pt-[120px] lg:pt-[200px]">
+        {/* Responsive grid: stacks on sm/xs, 2 cols on md+ */}
+        <div className="flex flex-col md:grid md:grid-cols-[1.1fr_0.9fr] lg:grid-cols-[1.2fr_0.8fr] gap-12 md:gap-8 items-center md:items-start mt-0">
+          <div className="flex flex-col items-center md:items-start w-full">
+            <div className="relative mb-8 md:mb-16 w-full max-w-[650px]">
+              {/* Scale decorative ellipses for smaller screens */}
               <FadeIn delay={0.2}>
                 <div className="absolute top-[-45px] left-[20px] w-[340px] h-[164px] rotate-[7.55deg]">
                   <motion.div
@@ -227,7 +228,7 @@ export const CallToActionSection = (): JSX.Element => {
               </FadeIn>
 
               <FadeIn delay={0.4}>
-                <div className="absolute top-[45px] left-[360px] w-[291px] h-[139px]">
+                <div className="absolute top-[45px] hidden lg:block left-[360px] w-[291px] h-[139px]">
                   <motion.div
                     animate={{ rotate: [0.56, 3, 0.56] }}
                     transition={{
@@ -244,13 +245,13 @@ export const CallToActionSection = (): JSX.Element => {
                       repeat: Infinity,
                       ease: "easeInOut",
                     }}
-                    className="absolute top-[23px] left-[7px] w-[261px] h-[93px] rounded-[130.61px/46.37px] border border-solid border-[#0c82a880] rotate-[-10.47deg]"
+                    className="absolute top-[23px] left-[7px]  w-[261px] h-[93px] rounded-[130.61px/46.37px] border border-solid border-[#0c82a880] rotate-[-10.47deg]"
                   />
                 </div>
               </FadeIn>
 
               <FadeIn delay={0.6}>
-                <h2 className="[font-family:'Roboto',Helvetica] font-medium text-transparent text-[70px] text-center tracking-[0] leading-[70px]">
+                <h2 className="[font-family:'Roboto',Helvetica] text-transparent text-[60px] ml-8 lg:text-[70px] text-center md:text-left tracking-[0] leading-[70px]">
                   <span className="text-[#1ab4cc]">Breaking</span>
                   <span className="text-white">
                     {" "}
@@ -262,38 +263,38 @@ export const CallToActionSection = (): JSX.Element => {
               </FadeIn>
             </div>
 
-            <FadeIn delay={0.8} className="flex gap-2.5 ml-8 mb-20">
-              <div className="bg-white rounded-[1000px] h-12 px-4 flex items-center">
+            <FadeIn delay={0.8} className="flex flex-col sm:flex-row gap-4 md:ml-12 mb-12 md:mb-20 w-full sm:w-auto px-4 sm:px-0">
+              <div className="bg-white rounded-[1000px] h-12 md:h-14 px-6 flex items-center justify-center cursor-pointer hover:bg-gray-100 transition-colors">
                 <img
-                  className="w-5 h-5"
+                  className="w-5 h-5 md:w-6 md:h-6"
                   alt="Apple Store"
                   src="/image--download-btn-icon-.svg"
-                  width="20"
-                  height="20"
+                  width="24"
+                  height="24"
                 />
-                <div className="ml-2 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
-                  <span className="font-light text-[10px] leading-tight">
+                <div className="ml-3 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
+                  <span className="font-light text-[10px] md:text-[11px] leading-tight text-gray-600">
                     Download on the
                   </span>
-                  <span className="font-semibold text-base leading-tight">
+                  <span className="font-semibold text-sm md:text-base leading-tight">
                     Apple Store
                   </span>
                 </div>
               </div>
 
-              <div className="bg-white rounded-[1000px] h-12 px-[15px] py-[7px] flex items-center">
+              <div className="bg-white rounded-[1000px] h-12 md:h-14 px-6 flex items-center justify-center cursor-pointer hover:bg-gray-100 transition-colors">
                 <img
-                  className="w-6 h-6"
+                  className="w-6 h-6 md:w-7 md:h-7"
                   alt="Google Play"
                   src="/mage-playstore.svg"
-                  width="24"
-                  height="24"
+                  width="28"
+                  height="28"
                 />
-                <div className="ml-2 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
-                  <span className="font-light text-[10px] leading-tight">
+                <div className="ml-3 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
+                  <span className="font-light text-[10px] md:text-[11px] leading-tight text-gray-600">
                     Get it on
                   </span>
-                  <span className="font-semibold text-base leading-tight">
+                  <span className="font-semibold text-sm md:text-base leading-tight">
                     Google play
                   </span>
                 </div>
@@ -302,14 +303,14 @@ export const CallToActionSection = (): JSX.Element => {
           </div>
 
           <motion.div
-            initial={{ opacity: 0, y: 100 }}
+            initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{
               duration: 1,
               delay: 0.5,
               ease: [0.25, 0.25, 0.25, 0.75],
             }}
-            className="relative h-[463px] -mt-36"
+            className="relative w-full h-[300px] hidden md:block lg:h-[380px] lg:-mt-20 z-0"
           >
             <img
               className="w-full h-full object-contain"
@@ -322,16 +323,16 @@ export const CallToActionSection = (): JSX.Element => {
           </motion.div>
         </div>
 
-        <FadeIn delay={0.6} direction="up">
-          <Card className="bg-[#ffffff1a] mx-auto w-fit mt-0 rounded-[355.24px] border border-solid border-[#1ab4cc] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)]">
-            <CardContent className="px-20 mx-8 py-8">
-              <div className="grid grid-cols-3 gap-24">
+        <FadeIn delay={0.6} direction="up" className="w-full px-4 sm:px-0">
+          <Card className="bg-[#ffffff10] mx-auto w-full md:w-fit mt-8 md:mt-0 rounded-2xl md:rounded-[355.24px] border border-solid border-[#1ab4cc]/40 backdrop-blur-[4px] backdrop-brightness-[110%] shadow-2xl relative z-10">
+            <CardContent className="px-4 sm:px-10 lg:px-20 py-6 md:py-10">
+              <div className="flex flex-col sm:flex-row justify-around md:grid md:grid-cols-3 gap-8 sm:gap-12 lg:gap-24">
                 {statistics.map((stat, index) => (
                   <div key={index} className="text-center">
-                    <div className="[font-family:'Roboto',Helvetica] font-medium text-white text-5xl tracking-[0] leading-[48px] whitespace-nowrap mb-2">
+                    <div className="[font-family:'Roboto',Helvetica] font-bold text-white text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-tight mb-1">
                       {stat.value}
                     </div>
-                    <div className="[font-family:'Roboto',Helvetica] font-medium text-white text-xl tracking-[0] leading-5 whitespace-nowrap">
+                    <div className="[font-family:'Roboto',Helvetica] font-medium text-[#1ab4cc] text-xs sm:text-sm lg:text-lg tracking-wide uppercase">
                       {stat.label}
                     </div>
                   </div>

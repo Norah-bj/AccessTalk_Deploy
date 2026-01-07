@@ -1,8 +1,9 @@
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
 import { useEffect, useState } from "react";
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import { FadeIn } from "../../../../components/animations/FadeIn";
+import { Menu, X } from "lucide-react";
 
 // Hero section
 
@@ -22,6 +23,7 @@ const statistics = [
 
 export const CallToActionSection = (): JSX.Element => {
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -35,23 +37,11 @@ export const CallToActionSection = (): JSX.Element => {
   return (
     <section id="home" className="relative w-full min-h-[800px] py-8 overflow-hidden">
       <div className="absolute top-0 left-0 w-full h-full">
+        {/* Combined wavy line and ellipse image */}
         <img
-          className="hidden lg:block absolute w-[79.81%] top-[calc(15.00%_-_235px)] left-[30.88%] h-[900px]"
-          alt="Line"
-          src="/line-6.webp"
-        />
-        <motion.div
-          animate={{
-            y: [0, -20, 0],
-            rotate: [59.45, 62, 59.45],
-            filter: ["blur(25px)", "blur(30px)", "blur(25px)"],
-          }}
-          transition={{
-            duration: 8,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-          className="hidden lg:block absolute top-[480px] right-[673px] w-[605px] h-[166px] bg-[#010610] rounded-[302.69px/83px] rotate-[59.45deg] blur-[25px]"
+          className="absolute w-[89.81%] top-[calc(15.00%_-_365px)] left-[29.88%] h-[1100px] object-contain"
+          alt="Wavy line with ellipse effect"
+          src="/Group 364.png"
         />
       </div>
 
@@ -62,8 +52,8 @@ export const CallToActionSection = (): JSX.Element => {
             : "bg-transparent py-8"
         }`}
       >
-        <div className="max-w-[1580px] mx-auto px-4 flex flex-col lg:flex-row items-center justify-between gap-4 lg:gap-0">
-          <FadeIn direction="right" className="flex items-center gap-4 lg:ml-12">
+        <div className="max-w-[1580px] mx-auto px-4 flex items-center justify-between">
+          <FadeIn direction="right" className="flex items-center gap-4 ml-[5px] lg:ml-12">
             <img
               className="w-[50px] h-[50px]"
               alt="AccessTalk Logo"
@@ -77,7 +67,7 @@ export const CallToActionSection = (): JSX.Element => {
             </h1>
           </FadeIn>
 
-          <nav className="hidden lg:flex flex-1 justify-center">
+          <nav className="flex-1 hidden lg:flex justify-center">
             {/* Modified container: remove overly specific rounded/bg styles when scrolled for cleaner look, 
                 or keep them but adjust. Let's keep the pill shape but make it cleaner in fixed mode?
                 Actually, the user asked for a "cool" effect. 
@@ -115,7 +105,7 @@ export const CallToActionSection = (): JSX.Element => {
             </div>
           </nav>
 
-          <FadeIn direction="left" delay={0.4}>
+          <FadeIn direction="left" delay={0.4} className="hidden xl:block">
             <motion.div
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
@@ -136,16 +126,86 @@ export const CallToActionSection = (): JSX.Element => {
               </a>
             </motion.div>
           </FadeIn>
+
+          {/* Mobile Menu Toggle */}
+          <button
+            className="lg:hidden text-white z-50 p-2"
+            onClick={() => setIsMobileMenuOpen(true)}
+            aria-label="Open menu"
+          >
+            <Menu className="w-8 h-8" />
+          </button>
         </div>
       </header>
 
-      <div className="relative max-w-[1580px] mx-auto px-4 pt-[120px] lg:pt-[220px]">
-        {/* Added pt-[220px] to push content down to end with screen height */}
-        <div className="flex flex-col-reverse lg:grid lg:grid-cols-2 gap-8 items-center lg:items-start mt-0">
-          <div>
-            <div className="relative mb-16">
+      {/* Mobile Menu Overlay - Moved outside header to prevent clipping */}
+      <AnimatePresence>
+            {isMobileMenuOpen && (
+              <>
+                {/* Backdrop */}
+                <motion.div
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
+                  className="fixed inset-0 z-[100] bg-black/70 backdrop-blur-sm"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                />
+                
+                {/* Sidebar */}
+                <motion.div
+                  initial={{ x: "100%" }}
+                  animate={{ x: 0 }}
+                  exit={{ x: "100%" }}
+                  transition={{ type: "spring", damping: 25, stiffness: 200 }}
+                  className="fixed top-0 right-0 bottom-0 w-[320px] sm:w-[400px] z-[110] bg-[#050917] flex flex-col items-center justify-center gap-8 shadow-2xl border-l border-[#1ab4cc]/20"
+                >
+                  <button
+                    className="absolute top-8 right-8 text-white p-2 hover:bg-white/10 rounded-full transition-colors"
+                    onClick={() => setIsMobileMenuOpen(false)}
+                  >
+                    <X className="w-8 h-8" />
+                  </button>
+
+                  <nav className="flex flex-col items-center gap-8">
+                    {navigationItems.map((item, index) => (
+                      <a
+                        key={index}
+                        href={item.href}
+                        onClick={() => setIsMobileMenuOpen(false)}
+                        className="[font-family:'Roboto',Helvetica] font-medium text-white text-2xl tracking-[0] hover:text-[#1ab4cc] transition-colors"
+                      >
+                        {item.label}
+                      </a>
+                    ))}
+                  </nav>
+
+                  <a href="#download" onClick={() => setIsMobileMenuOpen(false)}>
+                    <Button className="bg-[#ffffff4c] rounded-[355.24px] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)] h-[64px] px-10 hover:bg-[#ffffff66] transition-all">
+                      <span className="[font-family:'Roboto',Helvetica] font-medium text-white text-xl text-center tracking-[0] leading-5 whitespace-nowrap">
+                        Get our App
+                      </span>
+                      <img
+                        className="w-6 h-6 ml-2"
+                        alt="Download"
+                        src="/material-symbols-download-rounded.svg"
+                        width="24"
+                        height="24"
+                      />
+                    </Button>
+                  </a>
+                </motion.div>
+              </>
+            )}
+      </AnimatePresence>
+
+      <div className="relative max-w-[1580px] mx-auto px-4 pt-[120px] lg:pt-[200px]">
+        {/* Responsive grid: stacks on sm/xs, 2 cols on md+ */}
+        <div className="flex flex-col md:grid md:grid-cols-2 gap-12 md:gap-8 items-center md:items-start mt-0">
+          <div className="flex flex-col items-center md:items-start w-full">
+            <div className="relative mb-8 md:mb-16 w-full max-w-[650px]">
+              {/* Scale decorative ellipses for smaller screens */}
               <FadeIn delay={0.2}>
-                <div className="hidden lg:block absolute top-[-55px] left-[30px] w-[342px] h-[164px] rotate-[7.55deg]">
+                <div className="absolute top-[-30px] left-[-10px] sm:top-[-45px] sm:left-[20px] scale-[0.5] sm:scale-[0.7] md:scale-100 w-[340px] h-[164px] rotate-[7.55deg] origin-top-left">
                   <motion.div
                     animate={{ rotate: [-17.35, -15, -17.35] }}
                     transition={{
@@ -153,7 +213,7 @@ export const CallToActionSection = (): JSX.Element => {
                       repeat: Infinity,
                       ease: "easeInOut",
                     }}
-                    className="absolute top-[37px] left-[31px] w-[263px] h-[89px] rounded-[131.33px/44.73px] border border-solid border-[#0c82a880] rotate-[-17.35deg]"
+                    className="absolute top-[37px] left-[6px] w-[310px] h-[89px] rounded-[131.33px/44.73px] border border-solid border-[#0c82a880] rotate-[-17.35deg]"
                   />
                   <motion.div
                     animate={{ rotate: [-7.82, -10, -7.82] }}
@@ -168,7 +228,7 @@ export const CallToActionSection = (): JSX.Element => {
               </FadeIn>
 
               <FadeIn delay={0.4}>
-                <div className="absolute top-[45px] left-[400px] w-[291px] h-[139px]">
+                <div className="absolute top-[20px] right-[0px] sm:top-[45px] sm:left-[360px] scale-[0.5] sm:scale-[0.7] md:scale-100 w-[291px] h-[139px] origin-top-right sm:origin-top-left">
                   <motion.div
                     animate={{ rotate: [0.56, 3, 0.56] }}
                     transition={{
@@ -191,7 +251,7 @@ export const CallToActionSection = (): JSX.Element => {
               </FadeIn>
 
               <FadeIn delay={0.6}>
-                <h2 className="[font-family:'Roboto',Helvetica] font-medium text-transparent text-[40px] leading-[40px] lg:text-[70px] text-center tracking-[0] lg:leading-[70px]">
+                <h2 className="[font-family:'Roboto',Helvetica] font-medium text-transparent text-[36px] sm:text-[48px] md:text-[60px] lg:text-[70px] text-center md:text-left tracking-[0] leading-tight lg:leading-[70px] relative z-10">
                   <span className="text-[#1ab4cc]">Breaking</span>
                   <span className="text-white">
                     {" "}
@@ -202,39 +262,39 @@ export const CallToActionSection = (): JSX.Element => {
                 </h2>
               </FadeIn>
             </div>
-            
-            <FadeIn delay={0.8} className="flex flex-wrap justify-center lg:justify-start gap-2.5 lg:ml-16 mb-12 lg:mb-20">
-              <div className="bg-white rounded-[1000px] h-12 px-4 flex items-center">
+
+            <FadeIn delay={0.8} className="flex flex-col sm:flex-row gap-4 md:ml-8 mb-12 md:mb-20 w-full sm:w-auto px-4 sm:px-0">
+              <div className="bg-white rounded-[1000px] h-12 md:h-14 px-6 flex items-center justify-center cursor-pointer hover:bg-gray-100 transition-colors">
                 <img
-                  className="w-5 h-5"
+                  className="w-5 h-5 md:w-6 md:h-6"
                   alt="Apple Store"
                   src="/image--download-btn-icon-.svg"
-                  width="20"
-                  height="20"
+                  width="24"
+                  height="24"
                 />
-                <div className="ml-2 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
-                  <span className="font-light text-[10px] leading-tight">
+                <div className="ml-3 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
+                  <span className="font-light text-[10px] md:text-[11px] leading-tight text-gray-600">
                     Download on the
                   </span>
-                  <span className="font-semibold text-base leading-tight">
+                  <span className="font-semibold text-sm md:text-base leading-tight">
                     Apple Store
                   </span>
                 </div>
               </div>
 
-              <div className="bg-white rounded-[1000px] h-12 px-[15px] py-[7px] flex items-center">
+              <div className="bg-white rounded-[1000px] h-12 md:h-14 px-6 flex items-center justify-center cursor-pointer hover:bg-gray-100 transition-colors">
                 <img
-                  className="w-6 h-6"
+                  className="w-6 h-6 md:w-7 md:h-7"
                   alt="Google Play"
                   src="/mage-playstore.svg"
-                  width="24"
-                  height="24"
+                  width="28"
+                  height="28"
                 />
-                <div className="ml-2 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
-                  <span className="font-light text-[10px] leading-tight">
+                <div className="ml-3 flex flex-col items-start justify-center [font-family:'Roboto',Helvetica] font-normal text-black tracking-[0]">
+                  <span className="font-light text-[10px] md:text-[11px] leading-tight text-gray-600">
                     Get it on
                   </span>
-                  <span className="font-semibold text-base leading-tight">
+                  <span className="font-semibold text-sm md:text-base leading-tight">
                     Google play
                   </span>
                 </div>
@@ -243,14 +303,14 @@ export const CallToActionSection = (): JSX.Element => {
           </div>
 
           <motion.div
-            initial={{ opacity: 0, y: 100 }}
+            initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{
               duration: 1,
               delay: 0.5,
               ease: [0.25, 0.25, 0.25, 0.75],
             }}
-            className="relative h-[463px] -mt-28"
+            className="relative w-full h-[300px] sm:h-[400px] md:h-[463px] md:-mt-36 z-0"
           >
             <img
               className="w-full h-full object-contain"
@@ -263,16 +323,16 @@ export const CallToActionSection = (): JSX.Element => {
           </motion.div>
         </div>
 
-        <FadeIn delay={0.6} direction="up">
-          <Card className="bg-[#ffffff1a] mx-auto w-fit mt-0 rounded-[355.24px] border border-solid border-[#1ab4cc] backdrop-blur-[2.0px] backdrop-brightness-[110%] [-webkit-backdrop-filter:blur(2.0px)_brightness(110%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_1px_rgba(0,0,0,0.13),inset_-1px_0_1px_rgba(0,0,0,0.11)]">
-            <CardContent className="px-24 mx-8 py-8">
-              <div className="grid grid-cols-3 gap-24">
+        <FadeIn delay={0.6} direction="up" className="w-full px-4 sm:px-0">
+          <Card className="bg-[#ffffff10] mx-auto w-full md:w-fit mt-8 md:mt-0 rounded-2xl md:rounded-[355.24px] border border-solid border-[#1ab4cc]/40 backdrop-blur-[4px] backdrop-brightness-[110%] shadow-2xl relative z-10">
+            <CardContent className="px-4 sm:px-10 lg:px-20 py-6 md:py-10">
+              <div className="flex flex-col sm:flex-row justify-around md:grid md:grid-cols-3 gap-8 sm:gap-12 lg:gap-24">
                 {statistics.map((stat, index) => (
                   <div key={index} className="text-center">
-                    <div className="[font-family:'Roboto',Helvetica] font-medium text-white text-5xl tracking-[0] leading-[48px] whitespace-nowrap mb-2">
+                    <div className="[font-family:'Roboto',Helvetica] font-bold text-white text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-tight mb-1">
                       {stat.value}
                     </div>
-                    <div className="[font-family:'Roboto',Helvetica] font-medium text-white text-xl tracking-[0] leading-5 whitespace-nowrap">
+                    <div className="[font-family:'Roboto',Helvetica] font-medium text-[#1ab4cc] text-xs sm:text-sm lg:text-lg tracking-wide uppercase">
                       {stat.label}
                     </div>
                   </div>
